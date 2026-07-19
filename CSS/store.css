@@ -93,3 +93,69 @@ body{
     background:#1db954;
     border-radius:20px;
 }
+
+@media (max-width:768px) {
+    .stores{
+        display: flex;
+        flex-direction: column;
+    }
+    .store{
+        max-width: 100%;
+    }
+    
+}
+@media (max-width:425px){
+
+.store{
+    width:95%;
+    padding:20px;
+    text-align:center;
+}
+
+.store img{
+    width:80px;
+    height:80px;
+    display:block;
+    margin:0 auto;
+}
+
+.store button{
+    width:180px;
+    height:45px;
+    display:block;
+    margin:15px auto;
+    position:static;   
+}
+
+.store h2{
+    font-size:35px;
+    margin-top:20px;
+}
+
+.left-rating{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.left-rating h1{
+    font-size:60px;
+}
+
+.left-rating p{
+    font-size:22px;
+}
+
+.rate{
+    width:100%;
+    margin-top:20px;
+}
+.right-rating span{
+    display: none;
+}
+
+.progress{
+    width:100%;
+}
+
+}

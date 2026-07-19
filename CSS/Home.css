@@ -76,7 +76,10 @@ body {
     
     border-radius: 5px;
 }
-
+.nav h1{
+    width: 350px;
+    padding: 30px;
+}
 
 .navbar {
     width: 70%;
@@ -104,6 +107,7 @@ body {
     height: 400px;
     margin-top: 10px;
     margin-left: 20px;
+   
 }
 
 .sideimg img {
@@ -237,4 +241,74 @@ span {
 .hro p{
     padding:20px;
     line-height:1.7;
+}
+
+
+@media (max-width:768px) {
+    .nav{
+        width: 100%;
+    }
+    .nav img{
+        height: 30px;
+    }
+    .nav h1{
+        
+        font-size: 22px;
+    }
+    .navbar{
+        gap: 10px;
+    }
+    .about{
+        display: flex;
+        flex-direction: column;
+    }   
+    .sideimg{
+        margin: 40px;
+        margin-left: 110px;
+    }
+   
+    .text h2, .text p{
+        position: static;
+        margin: 50px;
+    }
+    
+}
+
+@media (max-width:425px) {
+    .nav{
+        width: 100%;
+    }
+    .nav h1{
+        display: none;
+    }
+    .navbar{
+        width: 100%;
+        gap: 8px;
+        font-size: 12px;
+    }
+    .home{
+        width: 100%;
+        background-size: cover;
+        background-position: center;
+    }
+    .sideimg{
+        width: 90%;
+        height: auto;
+        margin: 20px auto;
+    }
+    .sideimg{
+        width: 100%;
+        height: auto;
+    }
+    .text h2,.text p{
+        position: static;
+        width: 90%;
+        margin: 20px auto;
+    }
+    .text p{
+        font-size: 16px;
+    }
+    .feature{
+        flex-direction: column;
+    }
 }
